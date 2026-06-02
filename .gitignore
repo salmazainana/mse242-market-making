@@ -14,6 +14,9 @@ __pycache__/
 # Models (binary)
 models/*.pkl
 
+# Figures
+figures/
+
 # IDE
 .vscode/
 .idea/
