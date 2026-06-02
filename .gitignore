@@ -1,0 +1,19 @@
+# macOS
+.DS_Store
+
+# Large data files (too big for GitHub)
+data/*.csv
+data/*.zip
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Models (binary)
+models/*.pkl
+
+# IDE
+.vscode/
+.idea/
