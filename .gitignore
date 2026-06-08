@@ -20,3 +20,7 @@ figures/
 # IDE
 .vscode/
 .idea/
+
+# Local TAQ data
+data/
+data_taq.zip

@@ -1,0 +1,489 @@
+====================================================================================================
+WRDS TAQ TABLE INSPECTION: taqm_2026
+====================================================================================================
+
+----------------------------------------------------------------------------------------------------
+TABLE: taqm_2026.cqm_20260102
+----------------------------------------------------------------------------------------------------
+COLUMNS:
+  - date
+  - time_m
+  - time_m_nano
+  - ex
+  - sym_root
+  - sym_suffix
+  - bid
+  - bidsiz
+  - ask
+  - asksiz
+  - qu_cond
+  - qu_seqnum
+  - natbbo_ind
+  - qu_cancel
+  - qu_source
+  - rpi
+  - ssr
+  - luld_bbo_indicator
+  - finra_bbo_ind
+  - finra_adf_mpid
+  - finra_adf_time
+  - finra_adf_time_nano
+  - finra_adf_mpq_ind
+  - finra_adf_mquo_ind
+  - sip_message_id
+  - natl_bbo_luld
+  - part_time
+  - part_time_nano
+  - secstat_ind
+
+FIRST 3 ROWS:
+         date           time_m  time_m_nano ex sym_root sym_suffix  bid  bidsiz  ask  asksiz qu_cond  qu_seqnum natbbo_ind qu_cancel qu_source   rpi   ssr luld_bbo_indicator finra_bbo_ind finra_adf_mpid finra_adf_time  finra_adf_time_nano finra_adf_mpq_ind finra_adf_mquo_ind sip_message_id natl_bbo_luld        part_time  part_time_nano secstat_ind
+0  2026-01-02  03:59:00.173511          158  Z        A       <NA>  0.0       0  0.0       0       R        320          O      <NA>         C  <NA>  <NA>               <NA>          <NA>           <NA>           <NA>                    0              <NA>               <NA>           <NA>          <NA>  03:59:00.173205               0        <NA>
+1  2026-01-02  03:59:00.174291          537  K        A       <NA>  0.0       0  0.0       0       R        423          O      <NA>         C  <NA>  <NA>               <NA>          <NA>           <NA>           <NA>                    0              <NA>               <NA>           <NA>          <NA>  03:59:00.174026               0        <NA>
+2  2026-01-02  04:00:00.000472          129  H        A       <NA>  0.0       0  0.0       0       R        508          O      <NA>         C  <NA>  <NA>               <NA>          <NA>           <NA>           <NA>                    0              <NA>               <NA>           <NA>          <NA>  04:00:00.000002             326        <NA>
+
+----------------------------------------------------------------------------------------------------
+TABLE: taqm_2026.ctm_20260102
+----------------------------------------------------------------------------------------------------
+COLUMNS:
+  - date
+  - time_m
+  - time_m_nano
+  - ex
+  - sym_root
+  - sym_suffix
+  - tr_scond
+  - size
+  - price
+  - tr_stop_ind
+  - tr_corr
+  - tr_seqnum
+  - tr_id
+  - tr_source
+  - tr_rf
+  - part_time
+  - part_time_nano
+  - trf_time
+  - trf_time_nano
+  - tte_ind
+
+FIRST 3 ROWS:
+         date           time_m  time_m_nano ex sym_root sym_suffix tr_scond  size   price tr_stop_ind tr_corr  tr_seqnum           tr_id tr_source tr_rf        part_time  part_time_nano trf_time  trf_time_nano tte_ind
+0  2026-01-02  04:19:30.940885          651  P        A       <NA>       TI   1.0  137.29           N      00       4005  52983525029425         C  <NA>  04:19:30.940851             589     <NA>              0       0
+1  2026-01-02  04:19:30.945218          960  P        A       <NA>       TI   6.0  137.19           N      00       4006  52983525029426         C  <NA>  04:19:30.945195             853     <NA>              0       0
+2  2026-01-02  04:46:37.030120           42  T        A       <NA>       TI   1.0  136.21           N      00       4368  62879130799192         C  <NA>  04:46:37.029763             969     <NA>              0       0
+
+----------------------------------------------------------------------------------------------------
+TABLE: taqm_2026.complete_nbbo_20260102
+----------------------------------------------------------------------------------------------------
+COLUMNS:
+  - date
+  - time_m
+  - time_m_nano
+  - sym_root
+  - sym_suffix
+  - qu_cond
+  - natbbo_ind
+  - qu_source
+  - nbbo_qu_cond
+  - best_bid
+  - best_bidsizeshares
+  - best_ask
+  - best_asksizeshares
+
+FIRST 3 ROWS:
+         date           time_m  time_m_nano sym_root sym_suffix qu_cond natbbo_ind qu_source nbbo_qu_cond  best_bid  best_bidsizeshares best_ask best_asksizeshares
+0  2026-01-02  04:00:00.008375          551        A       <NA>       R          G         C         <NA>     126.0               10000     <NA>               <NA>
+1  2026-01-02  04:00:00.008405          633        A       <NA>       R          G         C         <NA>      <NA>                <NA>     <NA>               <NA>
+2  2026-01-02  04:00:02.016565          656        A       <NA>       R          U         C         <NA>     126.0               10000     <NA>               <NA>
+
+----------------------------------------------------------------------------------------------------
+TABLE: taqm_2026.nbbom_20260102
+----------------------------------------------------------------------------------------------------
+COLUMNS:
+  - date
+  - time_m
+  - time_m_nano
+  - ex
+  - sym_root
+  - sym_suffix
+  - bid
+  - bidsiz
+  - ask
+  - asksiz
+  - qu_cond
+  - qu_seqnum
+  - natbbo_ind
+  - finra_bbo_ind
+  - finra_adf_mpid
+  - qu_cancel
+  - qu_source
+  - nbbo_qu_cond
+  - best_bidex
+  - best_bid
+  - best_bidsiz
+  - best_bid_finra_mmid
+  - best_ask_qu_cond
+  - best_askex
+  - best_ask
+  - best_asksiz
+  - best_ask_finra_mmid
+  - luld_bbo_ind
+  - luld_nbbo_indicator
+  - sip_message_id
+  - part_time
+  - part_time_nano
+  - finra_adf_time
+  - finra_adf_time_nano
+  - secstat_ind
+
+FIRST 3 ROWS:
+         date           time_m  time_m_nano ex sym_root sym_suffix  bid  bidsiz  ask  asksiz qu_cond  qu_seqnum natbbo_ind finra_bbo_ind finra_adf_mpid qu_cancel qu_source nbbo_qu_cond best_bidex  best_bid  best_bidsiz best_bid_finra_mmid best_ask_qu_cond best_askex  best_ask  best_asksiz best_ask_finra_mmid luld_bbo_ind luld_nbbo_indicator sip_message_id        part_time  part_time_nano finra_adf_time  finra_adf_time_nano secstat_ind
+0  2026-01-02  03:59:00.173511          158  Z        A       <NA>  0.0       0  0.0       0       R        320          O          <NA>           <NA>      <NA>         C         <NA>          Z       0.0            0                <NA>             <NA>          Z       0.0            0                <NA>         <NA>                <NA>           <NA>  03:59:00.173205               0           <NA>                    0        <NA>
+1  2026-01-02  03:59:00.174291          537  K        A       <NA>  0.0       0  0.0       0       R        423          O          <NA>           <NA>      <NA>         C         <NA>          K       0.0            0                <NA>             <NA>          K       0.0            0                <NA>         <NA>                <NA>           <NA>  03:59:00.174026               0           <NA>                    0        <NA>
+2  2026-01-02  04:00:00.000472          129  H        A       <NA>  0.0       0  0.0       0       R        508          O          <NA>           <NA>      <NA>         C         <NA>          H       0.0            0                <NA>             <NA>          H       0.0            0                <NA>         <NA>                <NA>           <NA>  04:00:00.000002             326           <NA>                    0        <NA>
+
+----------------------------------------------------------------------------------------------------
+TABLE: taqm_2026.mastm_20260102
+----------------------------------------------------------------------------------------------------
+COLUMNS:
+  - date
+  - symbol_15
+  - sec_desc
+  - cusip
+  - sec_type
+  - cta_symbol
+  - old_symbol
+  - test_symbol_flag
+  - listed_exchange
+  - tape
+  - uot
+  - round_lot
+  - nyse_industry_code
+  - shares_outstanding
+  - halt_delay_reason
+  - specialist_clearing_agent
+  - specialist_clearing_num
+  - specialist_post_num
+  - specialist_panel
+  - tron_nysemkt
+  - tron_nasdaqbx
+  - tron_nsx
+  - tron_finra
+  - tron_ise
+  - tron_edge_a
+  - tron_edge_x
+  - tron_chx
+  - tron_nyse
+  - tron_arca
+  - tron_nasdaq
+  - tron_cboe
+  - tron_psx
+  - tron_batsy
+  - tron_bats
+  - tron_iex
+  - tick_pilot_indicator
+  - effective_date
+  - tron_ltse
+  - tron_memx
+  - tron_miax
+
+FIRST 3 ROWS:
+         date symbol_15                                        sec_desc      cusip sec_type cta_symbol old_symbol test_symbol_flag listed_exchange tape  uot  round_lot nyse_industry_code  shares_outstanding halt_delay_reason specialist_clearing_agent  specialist_clearing_num  specialist_post_num specialist_panel tron_nysemkt tron_nasdaqbx tron_nsx tron_finra tron_ise tron_edge_a tron_edge_x tron_chx tron_nyse tron_arca tron_nasdaq tron_cboe tron_psx tron_batsy tron_bats tron_iex tick_pilot_indicator effective_date tron_ltse tron_memx tron_miax
+0  2026-01-02         A                       Agilent Technologies Inc.  00846U101        A          A       <NA>                N               N    A    1        100               114A               283.5              <NA>                         G                        5                    8                I            1             1        1          1        0           1           1        1         1         1           1         0        1          1         1        1                 <NA>     1999-11-18         0         1         1
+1  2026-01-02        AA                               Alcoa Corporation  013872106        A         AA       <NA>                N               N    A    1        100               130A              258.96              <NA>                         G                        5                    8                U            1             1        1          1        0           1           1        1         1         1           1         0        1          1         1        1                 <NA>     2016-10-18         0         1         1
+2  2026-01-02       AAA  Alternative Access First Priority CLO Bond ETF  46144X610      ETF        AAA       <NA>                N               P    B    1        100               416A                 1.7              <NA>                      <NA>                     <NA>                 <NA>             <NA>            0             0        0          1        0           0           1        0         0         1           0         0        0          0         1        1                 <NA>     2022-10-17         0         1         0
+
+----------------------------------------------------------------------------------------------------
+TABLE: taqm_2026.luld_cqm_20260102
+----------------------------------------------------------------------------------------------------
+COLUMNS:
+  - date
+  - time_m
+  - time_m_nano
+  - sym_root
+  - sym_suffix
+  - low_price
+  - high_price
+  - qu_seqnum
+  - qu_source
+  - luld_price_band_indicator
+  - nbbo_luld_indicator
+  - reference_price
+  - num_extensions
+
+FIRST 3 ROWS:
+         date           time_m  time_m_nano sym_root sym_suffix  low_price  high_price  qu_seqnum qu_source luld_price_band_indicator nbbo_luld_indicator reference_price num_extensions
+0  2026-01-02  09:30:00.810826          948        A       <NA>     129.43      143.05     171859         C                      <NA>                   A            <NA>           <NA>
+1  2026-01-02  09:30:29.990488          636        A       <NA>     129.43      143.05     207204         C                      <NA>                   A            <NA>           <NA>
+2  2026-01-02  09:30:59.990523          109        A       <NA>     129.43      143.05     227866         C                      <NA>                   A            <NA>           <NA>
+
+----------------------------------------------------------------------------------------------------
+TABLE: taqm_2026.luld_ctm_20260102
+----------------------------------------------------------------------------------------------------
+COLUMNS:
+  - date
+  - time_m
+  - time_m_nano
+  - sym_root
+  - sym_suffix
+  - low_price
+  - high_price
+  - tr_seqnum
+  - tr_source
+  - luld_price_band_indicator
+  - reference_price
+  - num_extensions
+
+FIRST 3 ROWS:
+         date           time_m  time_m_nano sym_root sym_suffix  low_price  high_price  tr_seqnum tr_source luld_price_band_indicator reference_price num_extensions
+0  2026-01-02  09:30:00.810826          889        A       <NA>     129.43      143.05      22894         C                         A            <NA>           <NA>
+1  2026-01-02  09:30:29.990489          591        A       <NA>     129.43      143.05      36010         C                         B            <NA>           <NA>
+2  2026-01-02  09:30:59.990520          113        A       <NA>     129.43      143.05      39837         C                         B            <NA>           <NA>
+
+----------------------------------------------------------------------------------------------------
+TABLE: taqm_2026.wct_20260102
+----------------------------------------------------------------------------------------------------
+COLUMNS:
+  - date
+  - time_m
+  - time_m_nano
+  - sym_root
+  - sym_suffix
+  - type
+  - ex
+  - tr_scond
+  - size
+  - price
+  - tr_seqnum
+  - qtime
+  - qtime_nano
+  - nbo
+  - nbb
+  - nboqty
+  - nbbqty
+
+FIRST 3 ROWS:
+         date           time_m  time_m_nano sym_root sym_suffix type ex tr_scond  size   price  tr_seqnum            qtime  qtime_nano   nbo   nbb nboqty nbbqty
+0  2026-01-02  04:19:30.940885          651        A       <NA>    T  P       TI   1.0  137.29       4005  04:00:02.114615          45  <NA>  <NA>   <NA>   <NA>
+1  2026-01-02  04:19:30.945218          960        A       <NA>    T  P       TI   6.0  137.19       4006  04:00:02.114615          45  <NA>  <NA>   <NA>   <NA>
+2  2026-01-02  04:46:37.030120           42        A       <NA>    T  T       TI   1.0  136.21       4368  04:00:02.114615          45  <NA>  <NA>   <NA>   <NA>
+
+----------------------------------------------------------------------------------------------------
+TABLE: taqm_2026.wrds_iid_2026
+----------------------------------------------------------------------------------------------------
+COLUMNS:
+  - date
+  - sym_root
+  - sym_suffix
+  - buynumtrades_lr
+  - sellnumtrades_lr
+  - total_trade
+  - buyvol_lr
+  - sellvol_lr
+  - total_vol
+  - avg_buy_price_lr
+  - avg_sell_price_lr
+  - buy_dv_lr
+  - sell_dv_lr
+  - total_dv_lr
+  - vwavg_buy_price_lr
+  - vwavg_sell_price_lr
+  - symbol
+  - ctime
+  - ctime_nano
+  - cex
+  - csize
+  - cprc
+  - tr_seqnum_close
+  - c_official
+  - otime
+  - otime_nano
+  - oex
+  - osize
+  - oprc
+  - tr_seqnum_open
+  - o_official
+  - size_1pm
+  - ttime_1pm
+  - ttime_1pm_nano
+  - ptime_1pm
+  - size_4pm
+  - ttime_4pm
+  - ttime_4pm_nano
+  - ptime_4pm
+  - stime_open
+  - ttime_open
+  - ttime_open_nano
+  - ptime_open
+  - stime_close
+  - ttime_close
+  - ttime_close_nano
+  - ptime_close
+  - nbbot_1pm
+  - nbbot_1pm_nano
+  - nbo_1pm
+  - nbb_1pm
+  - nboqty_1pm
+  - nbbqty_1pm
+  - nbbot_4pm
+  - nbbot_4pm_nano
+  - nbo_4pm
+  - nbb_4pm
+  - nboqty_4pm
+  - nbbqty_4pm
+  - nbbot_after_open
+  - nbbot_after_open_nano
+  - nbo_after_open
+  - nbb_after_open
+  - nboqty_after_open
+  - nbbqty_after_open
+  - nbbot_before_close
+  - nbbot_before_close_nano
+  - nbo_before_close
+  - nbb_before_close
+  - nboqty_before_close
+  - nbbqty_before_close
+  - mid_1pm
+  - mid_4pm
+  - mid_after_open
+  - mid_before_close
+  - price_low_m
+  - price_high_m
+  - avg_price_m
+  - total_vol_m
+  - total_dollar_m
+  - total_n_trades_m
+  - vw_price_m
+  - price_low_b
+  - price_high_b
+  - avg_price_b
+  - total_vol_b
+  - total_dollar_b
+  - total_n_trades_b
+  - vw_price_b
+  - price_low_a
+  - price_high_a
+  - avg_price_a
+  - total_vol_a
+  - total_dollar_a
+  - total_n_trades_a
+  - vw_price_a
+  - ret_mkt_m
+  - n_outside_nbbo_trade
+  - n_oddlot_trade
+  - oddlot_vol
+  - oddlot_dollar
+  - n_iso_trade
+  - iso_vol
+  - iso_dollar
+  - buynumtrades_tick
+  - buyvol_tick
+  - buy_dv_tick
+  - avg_buy_price_tick
+  - sellnumtrades_tick
+  - sellvol_tick
+  - sell_dv_tick
+  - avg_sell_price_tick
+  - total_trade_tick
+  - total_vol_tick
+  - total_dv_tick
+  - vwavg_buy_price_tick
+  - vwavg_sell_price_tick
+  - buynumtrades_wrds
+  - buyvol_wrds
+  - buy_dv_wrds
+  - avg_buy_price_wrds
+  - sellnumtrades_wrds
+  - sellvol_wrds
+  - sell_dv_wrds
+  - avg_sell_price_wrds
+  - total_trade_wrds
+  - total_vol_wrds
+  - total_dv_wrds
+  - vwavg_buy_price_wrds
+  - vwavg_sell_price_wrds
+  - quotedspread_dollar_tw
+  - quotedspread_percent_tw
+  - bestofrdepth_dollar_tw
+  - bestbiddepth_dollar_tw
+  - bestofrdepth_share_tw
+  - bestbiddepth_share_tw
+  - effectivespread_dollar_ave
+  - effectivespread_percent_ave
+  - effectivespread_dollar_dw
+  - effectivespread_dollar_sw
+  - effectivespread_percent_dw
+  - effectivespread_percent_sw
+  - dollarrealizedspread_lr_ave
+  - percentrealizedspread_lr_ave
+  - dollarpriceimpact_lr_ave
+  - percentpriceimpact_lr_ave
+  - dollarrealizedspread_lr_sw
+  - dollarrealizedspread_lr_dw
+  - percentrealizedspread_lr_sw
+  - percentrealizedspread_lr_dw
+  - dollarpriceimpact_lr_sw
+  - dollarpriceimpact_lr_dw
+  - percentpriceimpact_lr_sw
+  - percentpriceimpact_lr_dw
+  - ivol_t
+  - ivol_q
+  - bs_ratio_num
+  - bs_ratio_vol
+  - tsignsqrtdvol1
+  - tsignsqrtdvol2
+  - n_obs
+  - n5_pos
+  - n30_pos
+  - hindex
+  - var_ratio1
+  - var_ratio2
+  - var_ratio3
+  - var_ratio4
+  - var_ratio5
+  - buynumtrades_retail
+  - buyvol_retail
+  - buy_dv_retail
+  - sellnumtrades_retail
+  - sellvol_retail
+  - sell_dv_retail
+  - total_trade_retail
+  - total_vol_retail
+  - total_dv_retail
+  - avg_buy_price_retail
+  - avg_sell_price_retail
+  - bs_ratio_retail_num
+  - bs_ratio_retail_vol
+  - buynumtrades_inst20k
+  - buyvol_inst20k
+  - buy_dv_inst20k
+  - sellnumtrades_inst20k
+  - sellvol_inst20k
+  - sell_dv_inst20k
+  - total_trade_inst20k
+  - total_vol_inst20k
+  - total_dv_inst20k
+  - avg_buy_price_inst20k
+  - avg_sell_price_inst20k
+  - bs_ratio_inst20k_num
+  - bs_ratio_inst20k_vol
+  - buynumtrades_inst50k
+  - buyvol_inst50k
+  - buy_dv_inst50k
+  - sellnumtrades_inst50k
+  - sellvol_inst50k
+  - sell_dv_inst50k
+  - total_trade_inst50k
+  - total_vol_inst50k
+  - total_dv_inst50k
+  - avg_buy_price_inst50k
+  - avg_sell_price_inst50k
+  - bs_ratio_inst50k_num
+  - bs_ratio_inst50k_vol
+
+FIRST 3 ROWS:
+         date sym_root sym_suffix  buynumtrades_lr  sellnumtrades_lr  total_trade  buyvol_lr  sellvol_lr  total_vol  avg_buy_price_lr  avg_sell_price_lr     buy_dv_lr    sell_dv_lr   total_dv_lr  vwavg_buy_price_lr  vwavg_sell_price_lr symbol            ctime  ctime_nano cex     csize    cprc  tr_seqnum_close  c_official            otime  otime_nano oex    osize    oprc  tr_seqnum_open  o_official  size_1pm        ttime_1pm  ttime_1pm_nano  ptime_1pm  size_4pm        ttime_4pm  ttime_4pm_nano  ptime_4pm  stime_open       ttime_open  ttime_open_nano  ptime_open  stime_close      ttime_close  ttime_close_nano  ptime_close        nbbot_1pm  nbbot_1pm_nano  nbo_1pm  nbb_1pm  nboqty_1pm  nbbqty_1pm        nbbot_4pm  nbbot_4pm_nano  nbo_4pm  nbb_4pm  nboqty_4pm  nbbqty_4pm nbbot_after_open  nbbot_after_open_nano  nbo_after_open  nbb_after_open  nboqty_after_open  nbbqty_after_open nbbot_before_close  nbbot_before_close_nano  nbo_before_close  nbb_before_close  nboqty_before_close  nbbqty_before_close  mid_1pm  mid_4pm  mid_after_open  mid_before_close  price_low_m  price_high_m  avg_price_m  total_vol_m  total_dollar_m  total_n_trades_m  vw_price_m  price_low_b  price_high_b  avg_price_b  total_vol_b  total_dollar_b  total_n_trades_b  vw_price_b  price_low_a  price_high_a  avg_price_a  total_vol_a  total_dollar_a  total_n_trades_a  vw_price_a  ret_mkt_m  n_outside_nbbo_trade  n_oddlot_trade  oddlot_vol  oddlot_dollar  n_iso_trade  iso_vol    iso_dollar  buynumtrades_tick  buyvol_tick   buy_dv_tick  avg_buy_price_tick  sellnumtrades_tick  sellvol_tick  sell_dv_tick  avg_sell_price_tick  total_trade_tick  total_vol_tick  total_dv_tick  vwavg_buy_price_tick  vwavg_sell_price_tick  buynumtrades_wrds  buyvol_wrds   buy_dv_wrds  avg_buy_price_wrds  sellnumtrades_wrds  sellvol_wrds  sell_dv_wrds  avg_sell_price_wrds  total_trade_wrds  total_vol_wrds  total_dv_wrds  vwavg_buy_price_wrds  vwavg_sell_price_wrds  quotedspread_dollar_tw  quotedspread_percent_tw  bestofrdepth_dollar_tw  bestbiddepth_dollar_tw  bestofrdepth_share_tw  bestbiddepth_share_tw  effectivespread_dollar_ave  effectivespread_percent_ave  effectivespread_dollar_dw  effectivespread_dollar_sw  effectivespread_percent_dw  effectivespread_percent_sw  dollarrealizedspread_lr_ave  percentrealizedspread_lr_ave  dollarpriceimpact_lr_ave  percentpriceimpact_lr_ave  dollarrealizedspread_lr_sw  dollarrealizedspread_lr_dw  percentrealizedspread_lr_sw  percentrealizedspread_lr_dw  dollarpriceimpact_lr_sw  dollarpriceimpact_lr_dw  percentpriceimpact_lr_sw  percentpriceimpact_lr_dw    ivol_t  ivol_q  bs_ratio_num  bs_ratio_vol  tsignsqrtdvol1  tsignsqrtdvol2  n_obs  n5_pos  n30_pos    hindex  var_ratio1  var_ratio2  var_ratio3  var_ratio4  var_ratio5  buynumtrades_retail  buyvol_retail  buy_dv_retail  sellnumtrades_retail  sellvol_retail  sell_dv_retail  total_trade_retail  total_vol_retail  total_dv_retail  avg_buy_price_retail  avg_sell_price_retail  bs_ratio_retail_num  bs_ratio_retail_vol  buynumtrades_inst20k  buyvol_inst20k  buy_dv_inst20k  sellnumtrades_inst20k  sellvol_inst20k  sell_dv_inst20k  total_trade_inst20k  total_vol_inst20k  total_dv_inst20k  avg_buy_price_inst20k  avg_sell_price_inst20k  bs_ratio_inst20k_num  bs_ratio_inst20k_vol  buynumtrades_inst50k  buyvol_inst50k  buy_dv_inst50k  sellnumtrades_inst50k  sellvol_inst50k  sell_dv_inst50k  total_trade_inst50k  total_vol_inst50k  total_dv_inst50k  avg_buy_price_inst50k  avg_sell_price_inst50k  bs_ratio_inst50k_num  bs_ratio_inst50k_vol
+0  2026-01-02        A       <NA>          12436.0           14117.0      26553.0   570685.0    659134.0  1229819.0        137.045743         136.960476  78194605.498  90246211.295  168440816.79          137.018855           136.916335      A  16:00:02.532132          75   N  392312.0  137.95          2411508         1.0  09:30:00.810823         867   N  10142.0  136.24           22892         1.0       1.0  12:59:55.911100             556     136.81     100.0  15:59:59.990611             275     137.92        67.0  09:30:00.895015              257       136.5        100.0  16:00:00.349891               434       137.92  12:59:48.377561              53   136.89   136.79       10000       10000  15:59:59.992124              73   137.92    137.9      300000      250000  09:30:00.814236                     87           136.5          136.25              20000             180000    16:00:00.027649                      610            137.96            137.84                10000                10000   136.84   137.91         136.375             137.9       135.22        137.95     137.0005    1622330.0    222587703.77             26555  137.202483       136.07         137.7   136.799455        163.0      22300.5282                40  136.813056       136.05        139.28   137.915647      29216.0     4030348.475                92  137.950044   0.012473                  1473           21129    408016.0   55912201.978         7131   258522  35426841.405              13223    1012553.0  139124134.85          137.030648               13463      639155.0   87516080.64           136.976524             26686       1651708.0   226640215.49            137.399361             136.924659            12556.0     993067.0  136461394.46          137.051585               14130      658641.0  90178821.026           136.960474             26686       1651708.0   226640215.49            137.414086             136.916501                0.151416                 0.001107            2232576.5548            2472112.3407            16296.93163            18066.79851                     0.05879                      0.00043                   0.071001                   0.071153                    0.000519                     0.00052                     0.017241                      0.000127                  0.041549                   0.000303                    0.028064                    0.027909                     0.000206                     0.000205                  0.04309                 0.043092                  0.000314                  0.000314       0.0     0.0      0.063307       0.07192             0.0             0.0   77.0    78.0     13.0  0.126386    0.225131    0.030051    0.024631    0.001809    0.966175                 1513        51487.0    7054901.405                  1535         57320.0    7853908.8381                3048          108807.0     14908810.243            137.005085             136.996487             0.007218             0.053609                 565.0        177571.0    24297922.158                  651.0         216702.0     29627207.555               1216.0           394273.0      53925129.712             136.879414              136.785669              0.070724              0.099248                  78.0         78064.0    10674988.711                  115.0         107411.0       14675542.8                193.0           185475.0      25350531.511             136.803903              136.617362               0.19171              0.158226
+1  2026-01-02       AA       <NA>          36211.0           34909.0      71120.0  2827779.0   2579248.0  5407027.0         55.783355          55.782399  157573810.52  143813329.68   301387140.2           55.723524            55.757853     AA  16:00:02.385163         182   N  350306.0   56.54          2411429         1.0  09:30:00.892089         257   N  52111.0   54.34           23098         1.0      50.0  12:59:59.695978             926      55.87       8.0  15:59:59.980272             741     56.565       100.0  09:30:00.892165              238       54.28        300.0  16:00:00.642307               708        56.57  12:59:57.366026             766    55.88    55.83      100000       50000  15:59:59.903162             266    56.57    56.56       70000      540000  09:30:00.801595                    996            54.3            53.9              30000              40000    16:00:00.029133                      176             56.61             56.56                10000                60000   55.855   56.565            54.1            56.585        53.21         56.61    55.783248    5757412.0    321199737.48             71108    55.78891        53.52          54.4    54.094857      70518.0    3818542.0861               586   54.149892        56.49         56.82    56.637142      70602.0    3993309.2033               270   56.560851   0.039688                  5828           50380   1186695.0   66192161.742        21678  1528057    85233903.4              36857    2855473.0  159115910.99           55.787029               35106     3043058.0  169895623.38            55.757702             71963       5898531.0   329011534.37             55.723136              55.830557            36794.0    2931668.0   163362717.1           55.776933               35169     2966863.0  165648817.26            55.768317             71963       5898531.0   329011534.37             55.723471              55.832985                0.041221                 0.000742            2038309.6339            1755740.7162           36501.656183           31428.487333                    0.020497                     0.000369                   0.025499                   0.025701                    0.000461                    0.000465                     0.008839                       0.00016                  0.011659                   0.000209                     0.00772                    0.007579                     0.000141                     0.000139                  0.01798                 0.017919                  0.000324                  0.000322       0.0     0.0      0.018307      0.045964             0.0             0.0   77.0    78.0     13.0  0.103499    0.130463    0.085844    0.263741    0.485461     0.14621                 3995       385422.0   21487465.095                  3745        327619.0    18268970.642                7740          713041.0     39756435.737             55.852275              55.865554               0.0323             0.081065                1005.0        988271.0    54895537.743                  782.0         841350.0     46818560.399               1787.0          1829621.0      101714098.14              55.683386               55.696386               0.12479              0.080301                 253.0        602743.0    33418786.737                  257.0         574002.0     31928898.473                510.0          1176745.0       65347685.21              55.597656               55.700653              0.007843              0.024424
+2  2026-01-02      AAA       <NA>             36.0              28.0         64.0     4636.0      1718.0     6354.0         24.993717          24.969364   115863.7986     42904.233   158768.0316           24.992191             24.97336    AAA  20:00:00.046942         249   P     100.0   24.95          3464837         1.0  09:30:00.342991         550   P      9.0    25.0          322955         1.0    1270.0  12:07:06.559685             173      24.99      65.0  15:59:54.294079             509      24.95         1.0  09:30:00.422981              952        25.0          0.0  20:00:00.046939               592        24.95  12:07:06.537011             399    25.02    24.94       10000       50000  15:59:54.293209             615    25.01    24.95       10000       10000  09:29:45.000452                    464           25.02           24.93              10000              20000    16:00:02.485881                      741             25.03             24.91                10000                10000    24.98    24.98          24.975             24.97        24.93          25.0    24.976103       6848.0     171092.8016                78   24.984346         25.0          25.0         25.0          9.0           225.0                 1        25.0         <NA>          <NA>         <NA>         <NA>            <NA>              <NA>        <NA>  -0.002002                     1              44       675.0     16855.5344            6      376       9386.36                 49       4442.0   110986.7727           24.979849                  26        2395.0    59831.0289            24.966285                75          6837.0    170817.8016             24.985766               24.98164               36.0       4636.0   115863.7986           24.993717                  43        2221.0     55454.003            24.961912                79          6857.0    171317.8016             24.992191              24.968034                0.061215                  0.00245            355875.59876            611953.95629           14227.781757           24531.176004                    0.025519                     0.001022                   0.025393                   0.025392                    0.001016                    0.001016                     0.014269                      0.000571                   0.01125                    0.00045                      0.0156                    0.015599                     0.000624                     0.000624                 0.009792                 0.009794                  0.000392                  0.000392  0.000001     0.0         0.125      0.459238             0.0             0.0   20.0    21.0     10.0  0.371704    0.666667    0.837644    0.716383    0.348825    0.218859                    5          503.0     12574.8661                     8           598.0      14934.1115                  13            1101.0       27508.9776              24.98318                24.9721             0.230769             0.086285                   1.0          1270.0         31737.3                    0.0              0.0              0.0                  1.0             1270.0           31737.3                  24.99                    <NA>                   1.0                   1.0                  <NA>            <NA>            <NA>                   <NA>             <NA>             <NA>                 <NA>               <NA>              <NA>                   <NA>                    <NA>                  <NA>                  <NA>
