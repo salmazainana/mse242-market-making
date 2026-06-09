@@ -28,3 +28,8 @@ data_taq.zip
 # Local TAQ data
 data/
 data_taq.zip
+
+# Keep the LOBSTER sample README
+!data/
+data/*
+!data/LOBSTER_SampleFiles_ReadMe.txt
